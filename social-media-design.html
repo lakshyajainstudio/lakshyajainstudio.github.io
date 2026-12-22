@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Social Media Design Services | Lakshya Jain Studio</title>
+
+  <meta name="description" content="Professional Instagram and Facebook social media design services, promotional creatives, carousel posts and branded campaigns by Lakshya Jain Studio.">
+
+  <meta name="theme-color" content="#090909">
+  <link rel="canonical" href="https://lakshyajainstudio.github.io/social-media-design.html">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #090909;
+      color: #f5f2ec;
+      font-family: 'DM Sans', sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    .topbar {
+      border-bottom: 1px solid #292929;
+      padding: 22px 0;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .brand span {
+      color: #c6a36b;
+    }
+
+    .nav a:last-child {
+      color: #c6a36b;
+    }
+
+    .hero {
+      padding: 100px 0 85px;
+      max-width: 850px;
+    }
+
+    .eyebrow {
+      color: #c6a36b;
+      font-size: 12px;
+      letter-spacing: 3px;
+      font-weight: 700;
+      margin-bottom: 22px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Manrope', sans-serif;
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      letter-spacing: -3px;
+      margin-bottom: 25px;
+    }
+
+    h1 span {
+      color: #c6a36b;
+    }
+
+    .hero p {
+      color: #b8b5ae;
+      max-width: 680px;
+      font-size: 18px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 23px;
+      border-radius: 4px;
+      font-weight: 700;
+      transition: .2s;
+    }
+
+    .primary {
+      background: #c6a36b;
+      color: #111;
+    }
+
+    .primary:hover {
+      background: #e0c18c;
+    }
+
+    .secondary {
+      border: 1px solid #555;
+    }
+
+    section {
+      padding: 75px 0;
+      border-top: 1px solid #292929;
+    }
+
+    .section-label {
+      color: #c6a36b;
+      letter-spacing: 2px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      font-size: clamp(30px, 5vw, 46px);
+      margin-bottom: 18px;
+    }
+
+    .intro {
+      color: #aaa69f;
+      max-width: 700px;
+      margin-bottom: 35px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: #141414;
+      border: 1px solid #292929;
+      padding: 28px;
+      border-radius: 8px;
+    }
+
+    .card .number {
+      color: #c6a36b;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    .card h3 {
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #aaa69f;
+      font-size: 15px;
+    }
+
+    .work-card {
+      min-height: 210px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      background: linear-gradient(145deg, #34251c, #17120f);
+    }
+
+    .work-card:nth-child(2) {
+      background: linear-gradient(145deg, #4b3828, #17120f);
+    }
+
+    .work-card:nth-child(3) {
+      background: linear-gradient(145deg, #282b27, #111);
+    }
+
+    .work-card p {
+      color: #d5c8b5;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .step {
+      border-top: 2px solid #c6a36b;
+      padding-top: 20px;
+    }
+
+    .step strong {
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .step p {
+      color: #aaa69f;
+      font-size: 14px;
+    }
+
+    .cta {
+      background: #17130f;
+      border: 1px solid #3b3023;
+      border-radius: 10px;
+      padding: 55px 35px;
+      text-align: center;
+    }
+
+    .cta p {
+      color: #aaa69f;
+      margin: 15px auto 25px;
+      max-width: 600px;
+    }
+
+    footer {
+      padding: 30px 0;
+      color: #888;
+      font-size: 13px;
+      border-top: 1px solid #292929;
+    }
+
+    @media(max-width: 760px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .steps {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero {
+        padding: 70px 0;
+      }
+
+      h1 {
+        letter-spacing: -1.5px;
+      }
+    }
+
+    @media(max-width: 430px) {
+      .steps {
+        grid-template-columns: 1fr;
+      }
+
+      .cta {
+        padding: 35px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="container nav">
+    <a class="brand" href="/">LAKSHYA JAIN <span>STUDIO</span></a>
+    <a href="/">← Back to Home</a>
+  </div>
+</header>
+
+<main>
+
+  <div class="container">
+    <section class="hero" style="border:0;">
+      <div class="eyebrow">SOCIAL MEDIA DESIGN SERVICES</div>
+
+      <h1>
+        Make Your Brand
+        <span>Stand Out.</span>
+      </h1>
+
+      <p>
+        Creative and professional social media designs
+        that help businesses build a consistent visual
+        identity and communicate their brand clearly.
+      </p>
+
+      <div class="actions">
+        <a class="btn primary" href="https://wa.me/918178468006">
+          Discuss Your Project ↗
+        </a>
+
+        <a class="btn secondary"
+           href="https://www.behance.net/lakshyajain006">
+          View Portfolio
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="section-label">WHAT I OFFER</div>
+      <h2>Social Media Design Services</h2>
+
+      <p class="intro">
+        Visual content designed to give your business
+        a professional and consistent social media presence.
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+          <div class="number">01 / POSTS</div>
+          <h3>Instagram & Facebook Posts</h3>
+          <p>
+            Promotional graphics, product highlights,
+            announcements and brand awareness creatives.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="number">02 / STORIES</div>
+          <h3>Instagram Stories</h3>
+          <p>
+            Attractive story designs for launches,
+            offers, updates and audience engagement.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="number">03 / CAROUSELS</div>
+          <h3>Carousel Designs</h3>
+          <p>
+            Multi-slide visual content that presents
+            information in a clear and engaging way.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="number">04 / CAMPAIGNS</div>
+          <h3>Social Media Campaigns</h3>
+          <p>
+            Coordinated creative designs built around
+            your brand identity and campaign message.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="number">05 / PROMOTIONS</div>
+          <h3>Promotional Banners</h3>
+          <p>
+            Graphics for seasonal promotions,
+            sales, events and special announcements.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="number">06 / BRANDING</div>
+          <h3>Brand Consistency</h3>
+          <p>
+            Consistent typography, colours and layouts
+            across your social media communication.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-label">SELECTED CONCEPT WORK</div>
+      <h2>Design That Communicates</h2>
+
+      <p class="intro">
+        A selection of creative directions and
+        self-initiated portfolio concepts.
+      </p>
+
+      <div class="grid">
+
+        <article class="card work-card">
+          <div class="number">CONCEPT PROJECT 01</div>
+          <h3>Café & Food Promotions</h3>
+          <p>Promotional social media campaign concepts.</p>
+        </article>
+
+        <article class="card work-card">
+          <div class="number">CONCEPT PROJECT 02</div>
+          <h3>Product Advertising</h3>
+          <p>Visual storytelling for product-focused brands.</p>
+        </article>
+
+        <article class="card work-card">
+          <div class="number">CONCEPT PROJECT 03</div>
+          <h3>Brand Campaigns</h3>
+          <p>Consistent creative directions for businesses.</p>
+        </article>
+
+      </div>
+
+      <div class="actions">
+        <a class="btn secondary"
+           href="https://www.behance.net/lakshyajain006">
+          Explore Full Portfolio ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-label">HOW IT WORKS</div>
+      <h2>A Simple Design Process</h2>
+
+      <div class="steps">
+
+        <div class="step">
+          <strong>01. Discussion</strong>
+          <p>Understand your business, goals and design needs.</p>
+        </div>
+
+        <div class="step">
+          <strong>02. Direction</strong>
+          <p>Plan the visual style, colours and creative approach.</p>
+        </div>
+
+        <div class="step">
+          <strong>03. Design</strong>
+          <p>Create the designs and share them for review.</p>
+        </div>
+
+        <div class="step">
+          <strong>04. Delivery</strong>
+          <p>Deliver approved final design files.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta">
+        <div class="section-label">LET'S WORK TOGETHER</div>
+
+        <h2>Have a Project in Mind?</h2>
+
+        <p>
+          Let's discuss your brand and create social media
+          visuals that communicate your ideas professionally.
+        </p>
+
+        <a class="btn primary"
+           href="https://wa.me/918178468006">
+          Start a Conversation ↗
+        </a>
+
+        <p>
+          Or email:
+          <a href="mailto:lakshyajain.design@gmail.com">
+            lakshyajain.design@gmail.com
+          </a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    © 2026 Lakshya Jain Studio. All rights reserved.
+    <br>
+    <a href="/">Home</a> ·
+    <a href="https://www.instagram.com/lakshyajain.design/">
+      Instagram
+    </a> ·
+    <a href="https://www.behance.net/lakshyajain006">
+      Behance
+    </a>
+  </div>
+</footer>
+
+</body>
+</html>
